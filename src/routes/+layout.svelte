@@ -28,7 +28,7 @@
     <div class="footer-links">
       <a class="footer-link" href="/">About</a>
       <a class="footer-link" href="/projects">Projects</a>
-      <a class="footer-link" href="/notes">Notes</a>
+      <a class="footer-link" href="https://derekbrimley.substack.com" target="_blank" rel="noopener noreferrer">Notes</a>
     </div>
     <div class="socials">
       <a class="social-link" href="https://x.com/derekbrimley" target="_blank" rel="noopener noreferrer">Twitter</a>

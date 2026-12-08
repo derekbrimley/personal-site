@@ -1,6 +1,8 @@
 {
   "redirects": [
-    { "source": "/garden", "destination": "/notes", "permanent": true },
-    { "source": "/garden/:path*", "destination": "/notes", "permanent": true }
+    { "source": "/garden", "destination": "https://derekbrimley.substack.com", "permanent": false },
+    { "source": "/garden/:path*", "destination": "https://derekbrimley.substack.com", "permanent": false },
+    { "source": "/notes", "destination": "https://derekbrimley.substack.com", "permanent": false },
+    { "source": "/notes/:path*", "destination": "https://derekbrimley.substack.com", "permanent": false }
   ]
 }

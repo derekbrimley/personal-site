@@ -2,7 +2,7 @@
   <nav class="header-nav">
     <a class="nav-item" href="/">About</a>
     <a class="nav-item" href="/projects">Projects</a>
-    <a class="nav-item" href="/notes">Notes</a>
+    <a class="nav-item" href="https://derekbrimley.substack.com" target="_blank" rel="noopener noreferrer">Notes</a>
   </nav>
   <div class="header-identity">
     <div class="ascii-banner">

@@ -104,13 +104,13 @@
 <!-- NOTES -->
 <div class="content-row">
   <div class="section-label">Notes</div>
-  <div class="log-row">
-    <div class="log-aside">
-      <!-- <div class="log-aside-title">thoughts</div> -->
-      <!-- <p class="log-aside-sub">A collection of notes, ideas, and half-formed thoughts from my Obsidian vault.</p> -->
-      <a class="log-more" href="/notes" data-sveltekit-reload>Explore my notes →</a>
+  <div class="proj-row">
+    <div class="proj-block">
+      <a class="proj-name" href="https://derekbrimley.substack.com/p/building-for-my-kids" target="_blank" rel="noopener noreferrer">Building For My Kids</a>
+      <p class="proj-desc">Every home fire burns to the honor of the household gods.</p>
     </div>
   </div>
+  <a class="all-projects-link" href="https://derekbrimley.substack.com" target="_blank" rel="noopener noreferrer">All notes on Substack →</a>
 </div>
 
 <style>
@@ -337,44 +337,6 @@
 
   .all-projects-link:hover { text-decoration: underline; }
 
-  /* LOGBOOK */
-  .log-row {
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 2rem;
-    align-items: start;
-  }
-
-  .log-aside {
-    border: 2px dashed var(--pink);
-    padding: 1rem 1.25rem;
-    box-shadow: 3px 3px 0 var(--pink);
-    background: rgba(212, 0, 106, 0.04);
-  }
-
-  .log-aside-title {
-    font-size: 1rem;
-    font-weight: 700;
-    color: var(--text);
-    margin-bottom: 0.4rem;
-  }
-
-  .log-aside-sub {
-    font-size: 1rem;
-    color: var(--text-dim);
-    line-height: 1.7;
-    margin-bottom: 0.75rem;
-  }
-
-  .log-more {
-    font-size: 1rem;
-    color: var(--link);
-    text-decoration: none;
-  }
-
-  .log-more:hover { text-decoration: underline; }
-
-
   /* RESPONSIVE */
   @media (max-width: 768px) {
     .about-row,
@@ -396,9 +358,6 @@
       margin-top: 0;
     }
 
-    .log-row {
-      grid-template-columns: 1fr;
-    }
   }
 
   @media (max-width: 480px) {
